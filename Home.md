@@ -19,7 +19,8 @@ far). The second PC does the heavy lifting: saving, stats, graphs, reports.
 
 There are three parts, all in one zip:
 
-- **FRAMELOG for DOS** sits in memory and notices every page flip a DOS game makes: plain VGA, Mode X and VESA.
+- **FRAMELOG for DOS** sits in memory and notices every page flip a DOS game makes: plain VGA, Mode X and VESA,
+  plus every buffer swap in 3dfx Glide games.
   It runs happily next to [NUKED SB-EMU](https://github.com/deon81997/NUKED-SBEMU).
 - **FRAMELOG for Windows 98** hooks the way a game puts a frame on screen: DirectDraw, Direct3D 5 to 9, Glide and
   OpenGL. Everything happens in memory, so no game or system files are touched.
