@@ -26,6 +26,11 @@ fllog.py COM3 -o run.csv --label D810
 The port can be `COM3`, `/dev/ttyUSB0`, or even a network address like `socket://127.0.0.1:4555` if your "game PC"
 is an emulator.
 
+While it records (since test9) it shows one status line that updates every second: frames so far, fps over the last
+second and since the start, the slowest recent frame and any lost frames. It also tells you when the game PC is
+connected but hasn't drawn anything yet. `--no-live` turns the line off; the CSV is the same either way. On Windows,
+`FLLOG.BAT` in the host zip does the same with a double-click.
+
 ### Labelling your runs
 
 Each CSV starts with a few `# key=value` lines describing the run. The game PC fills most of them in by itself (card,
